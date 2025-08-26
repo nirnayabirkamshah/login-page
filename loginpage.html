@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+   
+    <div class="header">
+    <h1>Login</h1>
+    <div class="login-container">
+    <div class="input-box">
+        <input type="text" id="username" name="username" placeholder="Username" required><br><br>
+
+    <div>
+        <input type="password" id="password" name="password" placeholder="Password" required><br><br>
+    </div>
+    </div>
+
+    <div class="remember">
+        <label><input  class="check"type="checkbox"><P class="p">Remember Me</P></label>
+        <a href="#" class="l">Forgot password?</a>
+
+        
+            <button type="submit">Login</button>
+        
+        <div>
+            <p>Don't Have an account?<a
+                href="#">Register</a></p>
+        
+          
+</body>
+<style>
+    a{
+        color:white;
+        text-decoration: none;
+    }
+    .check{
+        position: relative;
+        left: -70px;
+    }
+    .p{
+        position: relative;
+        left: -70px;
+        display: inline-block;
+
+    }
+    .l{
+        position: relative;
+        right: -70px;
+    }
+   .login-container .remember{
+        display:inline-block;
+        justify-content: space-between;
+        font-size: 14.5px;
+        margin: -15px 0 15px;
+       
+
+    }
+    .input-box input{
+        background: transparent;
+        width: 80%;
+        height: 40px;
+        border-radius: 25px;
+        padding: 5px ;
+       
+    }
+    .remember{
+        display:inline-block;
+    }
+
+   
+   
+     
+ 
+    
+    body{
+          background-image: url('https://static.vecteezy.com/system/resources/previews/008/311/935/non_2x/the-illustration-graphic-consists-of-abstract-background-with-a-blue-gradient-dynamic-shapes-composition-eps10-perfect-for-presentation-background-website-landing-page-wallpaper-vector.jpg'); /* Replace with your image path */
+    background-repeat: no-repeat; /* Prevents image repetition */
+    background-size: cover; /* Scales the image to cover the entire element */
+    background-position: center center; /* Centers the image */
+    background-attachment: fixed; /* Keeps the background fixed when scrolling */
+    }
+    h1 {
+        display: inline-block;
+         background-image: linear-gradient(to right, #f87be3, #6da8ff);
+          -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    }
+    .header {
+        text-align: center;
+        display: inline-block;
+        width: 500px;
+        height: 400px;
+        position: relative;
+        right: -500px;
+        bottom: -100px;
+        border-radius: 5%;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+        font-family: Arial, sans-serif;
+         -webkit-background-clip: text;
+
+         
+    }
+   
+    button{
+  width:400px;
+  height: 50px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: bold;
+  border: none;
+  transition: all ease 0.50s;
+}
+button:hover{
+    transform: scale(1.05);
+    opacity: 0.8;
+}
+button:active{
+    opacity: 0.4;
+     transform: scale(0.95);
+     background: transparent;
+}
+    
+
+</style>
+</html>
